@@ -1,0 +1,6 @@
+{
+  "seeds": [1000, 1001, 1002, 1003, 1004],
+  "timeout_seconds": 300,
+  "max_live_calls": 20,
+  "judge_timeout_seconds": 120
+}
